@@ -1,25 +1,19 @@
-# A simple calculator for two numbers.
+# Program 1: Simple Calculator
 
-# Ask the user for two numbers and an operator.
-first_number = float(input("Enter the first number: "))
-operator = input("Enter an operator (+, -, *, /): ")
-second_number = float(input("Enter the second number: "))
+num1 = float(input("Enter first number: "))
+op = input("Enter operator (+, -, *, /): ")
+num2 = float(input("Enter second number: "))
 
-# Choose the calculation based on the operator.
-if operator == "+":
-    answer = first_number + second_number
-    print("Answer:", answer)
-elif operator == "-":
-    answer = first_number - second_number
-    print("Answer:", answer)
-elif operator == "*":
-    answer = first_number * second_number
-    print("Answer:", answer)
-elif operator == "/":
-    if second_number == 0:
-        print("Error: Cannot divide by zero.")
+if op == "+":
+    print("Answer:", num1 + num2)
+elif op == "-":
+    print("Answer:", num1 - num2)
+elif op == "*":
+    print("Answer:", num1 * num2)
+elif op == "/":
+    if num2 == 0:
+        print("Error: Cannot divide by zero!")
     else:
-        answer = first_number / second_number
-        print("Answer:", answer)
+        print("Answer:", num1 / num2)
 else:
-    print("Error: Please enter a valid operator.")
+    print("Invalid operator!")
